@@ -1,0 +1,12 @@
+# Include production requirements
+-r requirements.txt
+
+# Additional development dependencies
+# (Testing and code quality tools are already in requirements.txt)
+
+# Development server with hot reload
+# (Flask built-in server is sufficient for development)
+
+# Optional: Debugging tools
+# ipdb>=0.13.0
+# ipython>=8.0.0

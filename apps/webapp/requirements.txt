@@ -1,0 +1,32 @@
+# Flask framework
+Flask==3.1.1  # Security fix: GHSA-4grg-w6v8-c28g
+
+# Production WSGI server
+gunicorn==23.0.0
+
+# Security
+flask-talisman==1.1.0
+
+# Environment management
+python-dotenv==1.0.1
+
+# Development and testing dependencies
+pytest==8.3.4
+pytest-cov==6.0.0
+pytest-flask==1.3.0
+requests==2.32.4  # Security fix: GHSA-9hjg-9r4m-mvj7
+
+# Code quality
+bandit==1.8.0
+safety==3.2.11
+flake8==7.1.1
+black==24.10.0
+
+# Monitoring and logging
+prometheus-flask-exporter==0.23.1
+
+# WSGI compatibility
+Werkzeug==3.1.3
+
+# Performance
+orjson==3.9.10
